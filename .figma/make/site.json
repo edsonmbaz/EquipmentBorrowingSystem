@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Manage ICT lab equipment borrowing with role-based requests, approvals, loans, returns, and reports for students, technicians, and administrators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
